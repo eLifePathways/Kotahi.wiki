@@ -19,14 +19,14 @@ Kotahi supports only ORCID login. This means all account creation, password mana
 #### Dashboard
 The Dashboard is considered the entry point of the application. From here a user can see all the articles they are working on and create new submissions. The usual actions of creating articles, renaming, archiving, and deleting are possible. Sorting of articles by title, status, and author is provided for those working on many projects. Sort preferences persist between sessions as a user’s preferred sort order. 
 
-<img width="1920" height="979" alt="FireShot_Capture_086_-_Kotahi_-_open_journals_-_164 90 211 252" src="https://github.com/user-attachments/assets/52a569f1-2146-4b34-81ae-a7bcca0150ac" />
+<img width="1000" height="500" alt="FireShot_Capture_086_-_Kotahi_-_open_journals_-_164 90 211 252" src="https://github.com/user-attachments/assets/52a569f1-2146-4b34-81ae-a7bcca0150ac" />
 
 #### Submission Page 
 The Submission Page is where the author(s) add all the relevant metadata for the Submission. Submission questions vary greatly depending on organisational policies, jurisdiction, and research area. Consequently, Kotahi has a built-in Submission Form builder (see Admin Section) so organisational admins can customise their Submission questions using a web UI.
 
 Kotahi supports a wide variety of publication types. Consequently, submissions can be uploaded as a variety of attachments, authored in the system, or even supplied as links (e.g. to Jupyter notebook instances, gitlab/github repos etc). 
 
-<img width="1912" height="973" alt="sub" src="https://github.com/user-attachments/assets/b2d0412f-3053-48af-ab5b-22e1bac6a238" />
+<img width="1000" height="500" alt="sub" src="https://github.com/user-attachments/assets/b2d0412f-3053-48af-ab5b-22e1bac6a238" />
 
 #### Manuscript Editor
 If a MS Word manuscript is uploaded at initial submission, then this page displays the working manuscript in full (otherwise the manuscript is handled as an attachment or link). Wax 2 is a full-featured web-based word processor which currently provides:
@@ -50,7 +50,7 @@ Wax is configurable and extensible. We designed it to be a full featured web-bas
 #### Workflow Control Panel
 This interface is used to manage the article through review.  Handling staff can be added through this interface, and decisions to publish can be made directly, as can requests to revise etc. This interface displays the article and all the metadata in a read-only view and enables real time chat and video call links. 
 
-<img width="1911" height="975" alt="control" src="https://github.com/user-attachments/assets/c952b0c4-4b50-442c-9d8e-bc2edebc16b2" />
+<img width="1000" height="500" alt="control" src="https://github.com/user-attachments/assets/c952b0c4-4b50-442c-9d8e-bc2edebc16b2" />
 
 #### Reviewer Queue
 This interface is a standalone interface that could be replaced to support different approaches to reviewer acquisition. Initially, the page supports inviting reviewers per review round to the working article. 
